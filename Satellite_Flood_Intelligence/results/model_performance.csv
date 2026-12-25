@@ -1,0 +1,4 @@
+Model,Parameters,Parameters_Millions,Checkpoint_Size_MB,Inference_Time_ms,Images_Per_Second
+SAR-only,1942433,1.942,22.3,13.54,73.87
+Optical-only,1944017,1.944,22.32,13.47,74.22
+Fusion,1944305,1.944,22.33,14.08,71.01

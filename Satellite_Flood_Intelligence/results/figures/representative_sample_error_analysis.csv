@@ -1,0 +1,10 @@
+Case,Image,Model,Valid_Pixels,GT_Water,Predicted_Water,TP,FP,FN,TN,Dice
+fusion_wins,Sri-Lanka_849649_S1Hand.tif,sar_only,218207,1892,850,820,30,1072,216285,0.5981
+fusion_wins,Sri-Lanka_849649_S1Hand.tif,optical_only,218207,1892,22391,1827,20564,65,195751,0.1505
+fusion_wins,Sri-Lanka_849649_S1Hand.tif,fusion,218207,1892,1717,1534,183,358,216132,0.8501
+optical_wins,Pakistan_70625_S1Hand.tif,sar_only,262144,4667,21140,1154,19986,3513,237491,0.0894
+optical_wins,Pakistan_70625_S1Hand.tif,optical_only,262144,4667,5096,3339,1757,1328,255720,0.684
+optical_wins,Pakistan_70625_S1Hand.tif,fusion,262144,4667,3696,2035,1661,2632,255816,0.4867
+both_struggle,Ghana_97059_S1Hand.tif,sar_only,27394,0,291,0,291,0,27103,0.0
+both_struggle,Ghana_97059_S1Hand.tif,optical_only,27394,0,232,0,232,0,27162,0.0
+both_struggle,Ghana_97059_S1Hand.tif,fusion,27394,0,249,0,249,0,27145,0.0
